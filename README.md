@@ -1,29 +1,45 @@
 # Hi, I'm Hikaru
 
-I design, build, and ship mobile apps on my own under the name HIITer. Based in Vancouver, Canada.
+**Front-end and mobile engineer in Vancouver, Canada.** I take products from first sketch to the app stores: design, code, payments, release, and support.
 
-I studied AI and computer vision at Tokyo University of Science (master's degree) and started my career as an engineer at SoftBank. I then moved into front-end development and design, building web apps for research institutions.
+- **7 apps live on the App Store and Google Play**, all designed, built, and run by me as [HIITer](https://www.hiiter.jp/en/)
+- **Senior front-end experience** building React and TypeScript web apps for scientists, with a focus on clear interfaces and data visualization
+- **Master's degree in AI and computer vision** from Tokyo University of Science, then infrastructure engineering at SoftBank
 
-**[HIITer website](https://www.hiiter.jp/en/)** · **[Portfolio](https://www.hiiter.jp/en/portfolio/)**
+**[Portfolio](https://www.hiiter.jp/en/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/hikaru-gyoji-8221a936b)** · **[Contact](https://www.hiiter.jp/en/contact/)**
 
-## Apps
+## Selected work
 
-| App | What it does | Get it |
-|---|---|---|
-| **HIITer** | A HIIT timer with exercise videos. Start with just 20 seconds. | [App Store](https://apps.apple.com/app/id6847835544) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.app) |
-| **Kanau** | Collect cards of things you want to do in life, then check them off with photos and notes. | [App Store](https://apps.apple.com/app/id6842822320) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.kanau) |
-| **PACE.** | Three-second speaking drills in English, for Japanese speakers. | [App Store](https://apps.apple.com/app/id6825985844) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.pace) |
-| **PACE. Korean** | The same three-second drills, in Korean. | [App Store](https://apps.apple.com/app/id6846599153) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.pace.korean) |
-| **Hiramevo** | A notebook that uses AI to sort, combine, and develop your ideas. | [App Store](https://apps.apple.com/app/id6837009433) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.hiramevo) |
-| **Rakuwari** | Split trip expenses across currencies. | [App Store](https://apps.apple.com/app/id6753788004) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.rakuwari) |
-| **Wobbly Animal Delivery** | Tilt your phone to keep a wobbly stack steady and deliver it. | [App Store](https://apps.apple.com/app/id6829510782) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.wobblyanimaldelivery) |
+### Hiramevo: an AI notebook for ideas
+Sorts, combines, and develops the ideas you capture.
+- React Native app with an Apple Watch app and a Home Screen widget written in Swift
+- AI backend on Cloudflare Workers (Hono, D1) with rate limiting and usage credits
+- [App Store](https://apps.apple.com/app/id6837009433) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.hiramevo)
 
-## Built with
+### HIITer: a HIIT timer with exercise videos
+Shows the exercise and the time left on one screen.
+- React Native and Expo, with local data in SQLite and state in Zustand
+- More than 700 automated tests
+- [App Store](https://apps.apple.com/app/id6847835544) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.app)
 
+### Rakuwari: split trip expenses across currencies
+Records shared costs and works out who owes whom.
+- Flutter and Riverpod, with a Supabase backend
+- Exchange-rate conversion, and deep links for sharing a group
+- [App Store](https://apps.apple.com/app/id6753788004) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.rakuwari)
+
+## More apps
+
+| App | What it does | Built with | Get it |
+|---|---|---|---|
+| **PACE.** | Three-second English speaking drills for Japanese speakers | React Native, 7,200 bundled audio clips | [App Store](https://apps.apple.com/app/id6825985844) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.pace) |
+| **PACE. Korean** | The same drills in Korean | React Native | [App Store](https://apps.apple.com/app/id6846599153) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.pace.korean) |
+| **Kanau** | Collect cards of things you want to do in life | React Native, Skia graphics, Swift iCloud module | [App Store](https://apps.apple.com/app/id6842822320) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.kanau) |
+| **Wobbly Animal Delivery** | Tilt your phone to deliver a wobbly stack, across 50 stages | Unity | [App Store](https://apps.apple.com/app/id6829510782) · [Google Play](https://play.google.com/store/apps/details?id=com.hiiter.wobblyanimaldelivery) |
+
+## Skills
+
+- **Front end:** TypeScript, React, Next.js
 - **Mobile:** React Native, Expo, Flutter, Swift
-- **Games:** Unity
-- **Web and backend:** TypeScript, Next.js, Supabase, Cloudflare Workers
-
-## Contact
-
-[Contact form](https://www.hiiter.jp/en/contact/) · [LinkedIn](https://www.linkedin.com/in/hikaru-gyoji-8221a936b) · [Instagram](https://www.instagram.com/hiiter.jp/)
+- **Backend:** Cloudflare Workers, Supabase, SQL
+- **Product:** UI design, in-app purchases (RevenueCat), ads (AdMob), store releases
