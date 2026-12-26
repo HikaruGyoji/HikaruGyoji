@@ -1,6 +1,6 @@
 # Hi, I'm Hikaru
 
-**Front-end and mobile engineer in Vancouver, Canada.** I take products from first sketch to the app stores: design, code, payments, release, and support.
+**Software engineer in Vancouver, Canada, focused on front-end and mobile.** I take products from first sketch to the app stores: design, code, payments, release, and support.
 
 - **7 apps live on the App Store and Google Play**, all designed, built, and run by me as [HIITer](https://www.hiiter.jp/en/)
 - **Senior front-end experience** building React and TypeScript web apps for scientists, with a focus on clear interfaces and data visualization
