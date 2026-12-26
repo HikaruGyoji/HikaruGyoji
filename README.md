@@ -6,7 +6,7 @@
 - **Senior front-end experience** building React and TypeScript web apps for scientists, with a focus on clear interfaces and data visualization
 - **Master's degree in AI and computer vision** from Tokyo University of Science, then infrastructure engineering at SoftBank
 
-**[Portfolio](https://www.hiiter.jp/en/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/hikaru-gyoji-8221a936b)** · **[Contact](https://www.hiiter.jp/en/contact/)**
+**[Portfolio](https://hikarugyoji.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/hikarugyoji)** · **[Contact](https://www.hiiter.jp/en/contact/)**
 
 ## Selected work
 
