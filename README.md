@@ -1,10 +1,10 @@
 # Hi, I'm Hikaru
 
-**Software engineer in Vancouver, Canada, focused on front-end and mobile.** I take products from first sketch to the app stores: design, code, payments, release, and support.
+**Software developer in Vancouver, Canada, focused on front-end and mobile.** I take products from first sketch to the app stores: design, code, payments, release, and support.
 
 - **7 apps live on the App Store and Google Play**, all designed, built, and run by me as [HIITer](https://www.hiiter.jp/en/)
 - **Senior front-end experience** building React and TypeScript web apps for scientists, with a focus on clear interfaces and data visualization
-- **Master's degree in AI and computer vision** from Tokyo University of Science, then infrastructure engineering at SoftBank
+- **Master of Engineering** from Tokyo University of Science, with research in AI and computer vision, then software engineering at SoftBank
 
 **[Portfolio](https://hikarugyoji.github.io/portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/hikarugyoji)** · **[Contact](https://www.hiiter.jp/en/contact/)**
 
